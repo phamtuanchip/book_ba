@@ -29,10 +29,7 @@ năng và phi chức năng của phần mềm — đây là tài liệu mà Dev 
 test case. Nếu BRD/PRD (Chương 19) nói &quot;vì sao&quot; và &quot;cái gì ở mức khái niệm&quot;, SRS nói <strong>&quot;cụ thể như
 thế nào&quot;</strong> — đủ chi tiết để hai người Dev khác nhau đọc SRS và hiểu ra <strong>cùng một cách</strong>, không có
 khoảng trống để tự suy đoán khác nhau.</p>
-<p><strong>IEEE 830</strong> là chuẩn công nghiệp lâu đời (từ IEEE — Institute of Electrical and Electronics
-Engineers) định nghĩa cấu trúc và tiêu chí chất lượng cho SRS. Dù ra đời từ thời Waterfall thịnh
-hành, cấu trúc này vẫn hữu ích làm khung tham khảo, kể cả khi đội áp dụng Agile chỉ dùng một phần
-rút gọn của nó.</p>
+<p><strong>IEEE 830</strong> là khung lịch sử mà mẫu FoodNow mượn bố cục. Nếu hợp đồng yêu cầu một tiêu chuẩn hiện hành cho requirements engineering, hãy đối chiếu tài liệu <a href="https://www.iso.org/standard/72089.html">ISO/IEC/IEEE 29148:2018</a>, ghi đúng phiên bản và phạm vi áp dụng. Mẫu sách là tài liệu học, không phải tuyên bố tuân thủ chuẩn.</p>
 <h2>20.2 Cấu trúc chuẩn IEEE 830 (rút gọn, thực chiến)</h2>
 <ol>
 <li><strong>Giới thiệu (Introduction)</strong>
@@ -74,10 +71,34 @@ mà cả các trường hợp lỗi/ngoại lệ (liên hệ Activity Diagram �
 </ul>
 <h3>Ví dụ: yêu cầu viết kém vs viết tốt</h3>
 <p><strong>Viết kém</strong>: &quot;Khách hàng có thể thanh toán online.&quot;</p>
-<p><strong>Viết tốt</strong> (FR-PAY-01): &quot;Hệ thống PHẢI cho phép khách hàng thanh toán bằng thẻ nội địa/quốc tế
-hoặc ví điện tử (MoMo, ZaloPay) thông qua cổng thanh toán tích hợp. Nếu giao dịch thất bại, hệ
-thống PHẢI hiển thị thông báo lỗi rõ ràng và cho phép khách hàng thử lại hoặc chọn phương thức
-thanh toán khác, không được huỷ giỏ hàng đã chọn.&quot;</p>
+<p><strong>Bản nháp để review</strong> (mỗi ID kiểm một hành vi, không tự thay ID của mẫu đã phát hành):</p>
+<table>
+<thead>
+<tr>
+<th>ID minh họa</th>
+<th>Khi nào</th>
+<th>Hành vi quan sát được</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EX-PAY-01</td>
+<td>Cổng thanh toán xác nhận giao dịch thất bại</td>
+<td>Hiện trạng thái thanh toán thất bại; không mất giỏ hàng.</td>
+</tr>
+<tr>
+<td>EX-PAY-02</td>
+<td>Chưa nhận kết quả vì cổng thanh toán quá thời gian chờ</td>
+<td>Hiện trạng thái chờ xác nhận; không báo thất bại dứt khoát và chưa tạo lần thanh toán thứ hai cho cùng đơn.</td>
+</tr>
+<tr>
+<td>EX-PAY-03</td>
+<td>Giao dịch trước đã được xác nhận thất bại</td>
+<td>Khách có thể thử lại hoặc chọn một phương thức được hỗ trợ.</td>
+</tr>
+</tbody>
+</table>
+<p>Ví dụ tổng hợp: QA mô phỏng phản hồi đến muộn, rồi kiểm đơn vẫn ở trạng thái chờ trước khi có xác nhận. BA không tự chọn ngưỡng timeout hay danh sách ví; cần người phụ trách xác nhận và ghi giả định riêng.</p>
 <h2>20.4 Mối quan hệ SRS — Use Case — User Story</h2>
 <p>Nhiều người mới nhầm lẫn SRS với Use Case Specification (Chương 22) hoặc User Story (Chương 23).
 Phân biệt:</p>
@@ -117,7 +138,7 @@ cho từng luồng nghiệp vụ phức tạp.</p>
 <p>Một bản SRS đầy đủ theo cấu trúc IEEE 830, điền sẵn cho module &quot;Đặt món &amp; Thanh toán&quot; của FoodNow
 App, được lưu tại:</p>
 <blockquote>
-<p><strong><code>templates/srs/FoodNow-SRS.md</code></strong></p>
+<p><a href="https://github.com/phamtuanchip/book_ba/blob/main/templates/srs/FoodNow-SRS.md">Mở mẫu SRS FoodNow</a></p>
 </blockquote>
 <p>Xem thêm bản đầy đủ tại Phụ lục B (cuối sách).</p>
 <h2>Bài tập</h2>
@@ -137,8 +158,7 @@ bên thứ ba (cổng thanh toán, SMS OTP) — nguồn gốc phổ biến của
 bên trở nên khó khăn, dễ nhầm lẫn đang nói về yêu cầu nào.</li>
 </ul>
 <h2>Tóm tắt &amp; tiếp theo</h2>
-<p>SRS đặc tả chi tiết nhất về chức năng và phi chức năng của phần mềm theo chuẩn IEEE 830 (hoặc biến
-thể rút gọn), là tài liệu Dev/QA dựa vào trực tiếp để làm việc — cần viết rõ ràng, có ID, có
+<p>SRS đặc tả chức năng và phi chức năng; bố cục trong chương lấy cảm hứng từ IEEE 830, là tài liệu Dev/QA dựa vào trực tiếp để làm việc — cần viết rõ ràng, có ID, có
 trường hợp ngoại lệ. Chương 21 sẽ đi sâu vào phần dễ bị viết sơ sài nhất của SRS: <strong>yêu cầu phi
 chức năng (Non-functional Requirements)</strong> và FRD.</p>
 

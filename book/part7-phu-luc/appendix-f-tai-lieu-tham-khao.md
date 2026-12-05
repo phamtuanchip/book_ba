@@ -9,24 +9,22 @@
 - **A Guide to the Business Analysis Body of Knowledge (BABOK Guide)** — IIBA. Tài liệu nền tảng
   chính thức, nguồn gốc của nhiều khái niệm trong sách này (elicitation, requirements
   classification, traceability, stakeholder analysis).
-- Trang chủ IIBA (International Institute of Business Analysis) — thông tin về chứng chỉ
-  ECBA/CCBA/CBAP, cộng đồng BA quốc tế.
+- [BABOK Guide của IIBA](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/) đi sâu vào các lĩnh vực kiến thức và kỹ thuật. [The Business Analysis Standard](https://www.iiba.org/TheStandard) là tài liệu nền tảng dễ tiếp cận hơn, không phải phiên bản mới của BABOK.
+- [Trang chứng chỉ chính thức của IIBA](https://www.iiba.org/business-analysis-certifications/iiba-certifications/) — kiểm tra yêu cầu và đề cương tại thời điểm đăng ký.
 - Trang chủ PMI (Project Management Institute) — thông tin về chứng chỉ PMI-PBA.
 
 ## Agile, Scrum, XP, Kanban
 
 - **Agile Manifesto** (agilemanifesto.org) — nguồn gốc chính thức của 4 giá trị và 12 nguyên tắc
   Agile đã trình bày ở Chương 7.
-- **Scrum Guide** — tài liệu chính thức, ngắn gọn, định nghĩa đầy đủ vai trò/sự kiện/artifact của
-  Scrum (Chương 8), cập nhật định kỳ bởi những người đồng sáng lập Scrum.
+- [Scrum Guide](https://scrumguides.org/download.html), bản chính thức tháng 11/2020 (đối chiếu 05/12/2026), giải thích trách nhiệm, sự kiện, artifact và cam kết trong Scrum.
 - **Extreme Programming Explained** (Kent Beck) — nguồn gốc các thực hành kỹ thuật XP (Chương 9).
 - Tài liệu về Kanban Method (David J. Anderson) — nguyên lý luồng liên tục và giới hạn WIP
   (Chương 10).
 
 ## Viết yêu cầu & tài liệu
 
-- **IEEE 830** — chuẩn cấu trúc SRS (Chương 20). Bản chuẩn chính thức có phí, nhưng nhiều tài liệu
-  tóm tắt cấu trúc miễn phí có sẵn trực tuyến.
+- **IEEE 830** là nguồn lịch sử cho bố cục mẫu SRS (Chương 20). Để tra phạm vi yêu cầu kỹ thuật theo chuẩn đang tham chiếu, xem [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html).
 - Sách/tài liệu về **User Story Mapping** (Jeff Patton) — kỹ thuật trực quan hoá backlog mở rộng
   thêm cho kỹ thuật phân rã Epic/User Story đã học ở Chương 24.
 - Tài liệu về cú pháp **Gherkin** và Behavior-Driven Development (BDD) — mở rộng thêm cho Acceptance

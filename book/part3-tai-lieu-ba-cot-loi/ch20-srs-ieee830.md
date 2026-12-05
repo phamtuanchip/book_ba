@@ -15,10 +15,7 @@ test case. Nếu BRD/PRD (Chương 19) nói "vì sao" và "cái gì ở mức kh
 thế nào"** — đủ chi tiết để hai người Dev khác nhau đọc SRS và hiểu ra **cùng một cách**, không có
 khoảng trống để tự suy đoán khác nhau.
 
-**IEEE 830** là chuẩn công nghiệp lâu đời (từ IEEE — Institute of Electrical and Electronics
-Engineers) định nghĩa cấu trúc và tiêu chí chất lượng cho SRS. Dù ra đời từ thời Waterfall thịnh
-hành, cấu trúc này vẫn hữu ích làm khung tham khảo, kể cả khi đội áp dụng Agile chỉ dùng một phần
-rút gọn của nó.
+**IEEE 830** là khung lịch sử mà mẫu FoodNow mượn bố cục. Nếu hợp đồng yêu cầu một tiêu chuẩn hiện hành cho requirements engineering, hãy đối chiếu tài liệu [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html), ghi đúng phiên bản và phạm vi áp dụng. Mẫu sách là tài liệu học, không phải tuyên bố tuân thủ chuẩn.
 
 ## 20.2 Cấu trúc chuẩn IEEE 830 (rút gọn, thực chiến)
 
@@ -55,10 +52,15 @@ lường được, truy vết được), cộng thêm các nguyên tắc riêng 
 
 **Viết kém**: "Khách hàng có thể thanh toán online."
 
-**Viết tốt** (FR-PAY-01): "Hệ thống PHẢI cho phép khách hàng thanh toán bằng thẻ nội địa/quốc tế
-hoặc ví điện tử (MoMo, ZaloPay) thông qua cổng thanh toán tích hợp. Nếu giao dịch thất bại, hệ
-thống PHẢI hiển thị thông báo lỗi rõ ràng và cho phép khách hàng thử lại hoặc chọn phương thức
-thanh toán khác, không được huỷ giỏ hàng đã chọn."
+**Bản nháp để review** (mỗi ID kiểm một hành vi, không tự thay ID của mẫu đã phát hành):
+
+| ID minh họa | Khi nào | Hành vi quan sát được |
+|---|---|---|
+| EX-PAY-01 | Cổng thanh toán xác nhận giao dịch thất bại | Hiện trạng thái thanh toán thất bại; không mất giỏ hàng. |
+| EX-PAY-02 | Chưa nhận kết quả vì cổng thanh toán quá thời gian chờ | Hiện trạng thái chờ xác nhận; không báo thất bại dứt khoát và chưa tạo lần thanh toán thứ hai cho cùng đơn. |
+| EX-PAY-03 | Giao dịch trước đã được xác nhận thất bại | Khách có thể thử lại hoặc chọn một phương thức được hỗ trợ. |
+
+Ví dụ tổng hợp: QA mô phỏng phản hồi đến muộn, rồi kiểm đơn vẫn ở trạng thái chờ trước khi có xác nhận. BA không tự chọn ngưỡng timeout hay danh sách ví; cần người phụ trách xác nhận và ghi giả định riêng.
 
 ## 20.4 Mối quan hệ SRS — Use Case — User Story
 
@@ -79,7 +81,7 @@ cho từng luồng nghiệp vụ phức tạp.
 Một bản SRS đầy đủ theo cấu trúc IEEE 830, điền sẵn cho module "Đặt món & Thanh toán" của FoodNow
 App, được lưu tại:
 
-> **`templates/srs/FoodNow-SRS.md`**
+> [Mở mẫu SRS FoodNow](https://github.com/phamtuanchip/book_ba/blob/main/templates/srs/FoodNow-SRS.md)
 
 Xem thêm bản đầy đủ tại Phụ lục B (cuối sách).
 
@@ -101,7 +103,6 @@ Xem thêm bản đầy đủ tại Phụ lục B (cuối sách).
 
 ## Tóm tắt & tiếp theo
 
-SRS đặc tả chi tiết nhất về chức năng và phi chức năng của phần mềm theo chuẩn IEEE 830 (hoặc biến
-thể rút gọn), là tài liệu Dev/QA dựa vào trực tiếp để làm việc — cần viết rõ ràng, có ID, có
+SRS đặc tả chức năng và phi chức năng; bố cục trong chương lấy cảm hứng từ IEEE 830, là tài liệu Dev/QA dựa vào trực tiếp để làm việc — cần viết rõ ràng, có ID, có
 trường hợp ngoại lệ. Chương 21 sẽ đi sâu vào phần dễ bị viết sơ sài nhất của SRS: **yêu cầu phi
 chức năng (Non-functional Requirements)** và FRD.

@@ -57,10 +57,12 @@ vì thường không có quyền quản lý trực tiếp nhưng vẫn cần đi
 
 | Chứng chỉ | Tổ chức cấp | Phù hợp giai đoạn | Đặc điểm |
 |---|---|---|---|
-| **ECBA** (Entry Certificate in Business Analysis) | IIBA | Mới vào nghề, chưa có/ít kinh nghiệm | Không yêu cầu kinh nghiệm làm việc, kiểm tra kiến thức nền tảng theo BABOK |
-| **CCBA** (Certification of Competency in Business Analysis) | IIBA | 2-3 năm kinh nghiệm | Yêu cầu một số giờ kinh nghiệm thực tế theo BABOK, mức trung cấp |
-| **CBAP** (Certified Business Analysis Professional) | IIBA | 5+ năm kinh nghiệm | Chứng chỉ được công nhận rộng rãi nhất cho BA senior, yêu cầu nhiều giờ kinh nghiệm và giờ học liên tục (CDU) |
+| **ECBA** (Entry Certificate in Business Analysis) | IIBA | Mới vào nghề, chưa có/ít kinh nghiệm | Chứng chỉ nhập môn; đối chiếu đề cương và điều kiện ECBA hiện hành trước khi đăng ký |
+| **CCBA** (Certification of Capability in Business Analysis) | IIBA | 2-3 năm kinh nghiệm | Yêu cầu một số giờ kinh nghiệm thực tế theo BABOK, mức trung cấp |
+| **CBAP** (Certified Business Analysis Professional) | IIBA | 5+ năm kinh nghiệm | Ở bậc nâng cao; phân biệt giờ phát triển nghề nghiệp (PD) khi nộp hồ sơ với đơn vị duy trì chứng chỉ (CDU) sau khi đạt |
 | **PMI-PBA** (Professional in Business Analysis) | PMI | Có kinh nghiệm, thường kết hợp làm việc gần PM | Nhấn mạnh liên kết giữa business analysis và project management |
+
+Bảng mô tả giai đoạn nghề **để tham khảo**, không quy đổi số năm thành đủ điều kiện thi. Đối chiếu ngày 05/12/2026: với CCBA/CBAP, xem mục hồ sơ trong [FAQ IIBA](https://www.iiba.org/business-analysis-certifications/certification-faq/); với PMI-PBA, dùng [trang chứng chỉ của PMI](https://www.pmi.org/certifications/business-analysis-pba).
 
 > **BABOK (Business Analysis Body of Knowledge)** là tài liệu nền tảng của IIBA, tổng hợp các kỹ
 > thuật và khái niệm chuẩn cho nghề BA — nhiều khái niệm trong sách này (elicitation, requirements
